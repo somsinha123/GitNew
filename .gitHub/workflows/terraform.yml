@@ -35,12 +35,15 @@ jobs:
 
       # Terraform Init
       - name: Terraform Init
+        working-directory: ./environments/preprod
         run: terraform init
 
       # Terraform Plan
       - name: Terraform Plan
+        working-directory: ./environments/preprod
         run: terraform plan
 
       # Terraform Apply
       - name: Terraform Apply
+        working-directory: ./environments/preprod
         run: terraform apply -auto-approve
